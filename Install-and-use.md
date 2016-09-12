@@ -33,7 +33,9 @@ or
 yo bitch nameProject
 ```
 
-After install dependencies (with npm and/or bower), running your project using default task on Gulp, running:
+
+###  Start
+Running your project using default task on Gulp, running:
 
 ```sh
 gulp
