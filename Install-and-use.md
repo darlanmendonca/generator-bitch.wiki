@@ -35,7 +35,7 @@ yo bitch nameProject
 
 
 ###  Start
-Running your project using default task on Gulp, running:
+To run your project, use default task of Gulp, just run in terminal:
 
 ```sh
 gulp
