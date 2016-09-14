@@ -35,7 +35,12 @@ yo bitch nameProject
 
 
 ###  Start
-To run your project, use default task of Gulp, just run in terminal:
+
+Only in the first time, run tasks vendorJS and vendorCSS to bundle vendors. After all, when you install dependencies with bower --save..., this tasks will run automatically.
+
+```gulp vendorJS vendorCSS```
+
+And finally, to start project in development environment, use default task of Gulp, just run in terminal:
 
 ```sh
 gulp
