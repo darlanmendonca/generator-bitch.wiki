@@ -3,8 +3,9 @@ Detailed, generator-bitch offer:
 Views
 - [Jade](https://github.com/jadejs/jade)
 - [EJS](https://github.com/tj/ejs)
+- HTML
 
-Frontend Frameworks
+Javascript Frameworks
 - [Angular.js](https://angularjs.org)
 
 Styles
@@ -15,4 +16,3 @@ Styles
 Scripts
 - Javascript
   - Ecma 6
-  - Ecma 5
